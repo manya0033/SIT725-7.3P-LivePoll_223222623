@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Live Poll</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="poll-container">
+
+        <h1>Live Poll</h1>
+
+        <p>Which area of computing interests you the most?</p>
+
+        <div class="poll-option">
+            <button onclick="sendVote('Artificial Intelligence')">
+                Artificial Intelligence
+            </button>
+
+            <span id="Artificial Intelligence">0</span>
+        </div>
+
+        <div class="poll-option">
+            <button onclick="sendVote('Cybersecurity')">
+                Cybersecurity
+            </button>
+
+            <span id="Cybersecurity">0</span>
+        </div>
+
+        <div class="poll-option">
+            <button onclick="sendVote('Web Development')">
+                Web Development
+            </button>
+
+            <span id="Web Development">0</span>
+        </div>
+
+        <div class="poll-option">
+            <button onclick="sendVote('Data Science')">
+                Data Science
+            </button>
+
+            <span id="Data Science">0</span>
+        </div>
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
